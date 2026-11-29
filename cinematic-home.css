@@ -15,8 +15,7 @@
 .cinematic-home .scene .text-link{font-size:14px;border-bottom:1px solid #caddf4a6;padding-bottom:3px}
 .cinematic-home .scene .card{position:absolute;bottom:34px;right:1%;width:242px;padding:17px 19px;border-radius:18px;background:#10213ae8;border:1px solid #a1b9d47b;box-shadow:0 10px 38px #02070e52;backdrop-filter:blur(10px)}
 .cinematic-home .scene .card strong{display:block;font:normal 22px/1.14 Georgia,serif;margin:7px 0 11px}
-.cinematic-home .scene .card .price{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #a1b9d44c;padding-top:10px;font-size:12px}
-.cinematic-home .scene .price b{color:#f6cb91;font-size:17px}
+.cinematic-home .scene .card .card-link{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #a1b9d44c;padding-top:10px;font-size:12px}
 @media(max-width:760px){.cinematic-home .scene .wrap{width:calc(100% - 38px)}
 .cinematic-home .scene .hero-layout{min-height:0;display:block;padding:28px 0 10px}
 .cinematic-home .scene .eyebrow{font-size:9px}
@@ -37,7 +36,7 @@
 .cinematic-home .scene .hero-art img{width:100%;height:100%;object-fit:cover;display:block}
 .cinematic-home .scene .text-link,.cinematic-home .scene .card{color:#fffaf1}
 .cinematic-home .scene .card strong{max-width:13em}
-.cinematic-home .scene .card .price{color:#e8edf8;margin-top:0}
+.cinematic-home .scene .card .card-link{color:#e8edf8;margin-top:0}
 .cinematic-home .scene .card .eyebrow{font-size:9px}
 .cinematic-home .scene-note{position:absolute;right:1%;bottom:13px;color:#b5c6dc;font-size:10px;letter-spacing:.03em}
 .cinematic-home .home-options{padding-top:27px;padding-bottom:43px;background:linear-gradient(#081425,#10213a);color:#fffaf1}
@@ -56,7 +55,7 @@
 }
 .cinematic-home .home-intro{margin:0 0 3rem}
 .cinematic-home .home-intro .wrap{width:min(100% - 2.5rem, 75rem)}
-.cinematic-home .scene .card .price{letter-spacing:normal;line-height:1.3;font-weight:400}
+.cinematic-home .scene .card .card-link{letter-spacing:normal;line-height:1.3;font-weight:400}
 .cinematic-home .home-options{border-top:0}
 .cinematic-home .home-options>.wrap{width:min(100% - 112px,1320px)}
 .cinematic-home .home-options h2{max-width:none;font-size:clamp(28px,3vw,44px);line-height:1.12}
